@@ -1,0 +1,37 @@
+[package]
+name = "aura"
+version = "0.1.0"
+description = "A Dynamic Island style translation tool"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "aura_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+tauri-plugin-positioner = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }
+clipboard-rs = "0.2"
+parking_lot = "0.12"
+lru = "0.12"
+sha2 = "0.10"
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+regex = "1"
+urlencoding = "2"
+html-escape = "0.2"
+base64 = "0.22"
+winreg = "0.52"
